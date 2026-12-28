@@ -33,4 +33,7 @@ sequenceDiagram
 
 ---
 
-Xem thêm: [`backend-engineering-roadmap/04-distributed-systems`](https://github.com/techcraft-official/backend-engineering-roadmap/blob/main/04-distributed-systems/README.md) · [TechCraft Dev Insider](https://www.patreon.com/collection/2114789?view=expanded&source=github)
+> **Đi sâu hơn từ chủ đề này (TechCraft):** Pattern này tóm gọn cấu trúc khóa chống lặp; phần chuyên sâu phân tích race condition khi gọi đồng thời, retention policy và xử lý trạng thái trung gian trên Production.
+> - **Đọc chuyên sâu:** [Backend Internals (Dev Insider · mở miễn phí P01–P05)](https://www.patreon.com/collection/2114789?view=expanded&source=github)
+> - **Học qua lộ trình video thực chiến:** [Backend Engineering chuẩn Production (Udemy)](https://www.udemy.com/course/backend-engineering-hieu-sau-server-api-chuan-production/?couponCode=TECHCRAFT_BE_DEC13)
+> - **Tài liệu liên quan trên GitHub:** [`backend-engineering-roadmap/04-distributed-systems`](https://github.com/techcraft-official/backend-engineering-roadmap/blob/main/04-distributed-systems/README.md)

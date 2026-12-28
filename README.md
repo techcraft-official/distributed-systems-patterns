@@ -21,9 +21,10 @@ Triết lý của **TechCraft**: Trong hệ thống phân tán, mạng luôn có
 
 ## Liên kết hệ sinh thái TechCraft
 
-- **Sơ đồ kiến trúc:** [`system-design-visualized`](https://github.com/techcraft-official/system-design-visualized)
-- **Xử lý sự cố:** [`production-incident-handbook`](https://github.com/techcraft-official/production-incident-handbook)
-- **Lộ trình Backend:** [`backend-engineering-roadmap`](https://github.com/techcraft-official/backend-engineering-roadmap)
-- **TechCraft Dev Insider (5 phần mở miễn phí):** [patreon.com/cw/techcraft_official](https://www.patreon.com/cw/techcraft_official?source=github)
+> *6 pattern này là khung thiết kế chịu lỗi cốt lõi. Để đào sâu các kịch bản phức tạp thực tế (duplicate delivery, outbox lag, split-brain, reconciliation và bài lab phân tích sự cố):*
+
+- **TechCraft Dev Insider (Patreon):** [Backend Internals (mở miễn phí P01–P05)](https://www.patreon.com/collection/2114789?view=expanded&source=github) · [Event Sourcing & CQRS (P1–P30)](https://www.patreon.com/collection/2388709?view=expanded&source=github) · [Data Architecture (P1–P20)](https://www.patreon.com/collection/2451327?view=expanded&source=github)
+- **Khóa học video trên Udemy:** [Backend Engineering chuẩn Production](https://www.udemy.com/course/backend-engineering-hieu-sau-server-api-chuan-production/?couponCode=TECHCRAFT_BE_DEC13)
+- **Tài liệu liên quan trên GitHub:** [`system-design-visualized`](https://github.com/techcraft-official/system-design-visualized) · [`production-incident-handbook`](https://github.com/techcraft-official/production-incident-handbook) · [`backend-engineering-roadmap`](https://github.com/techcraft-official/backend-engineering-roadmap)
 
 Giấy phép: [MIT](./LICENSE)

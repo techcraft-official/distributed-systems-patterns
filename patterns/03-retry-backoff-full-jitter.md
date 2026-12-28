@@ -34,4 +34,7 @@ Cách này rải đều lưu lượng retry trên trục thời gian, giúp back
 
 ---
 
-Xem thêm playbook: [Retry Storm & Poison Pill DLQ](https://github.com/techcraft-official/production-incident-handbook/blob/main/playbooks/05-retry-storm-poison-pill-dlq.md) · [TechCraft Dev Insider](https://www.patreon.com/collection/2114789?view=expanded&source=github)
+> **Đi sâu hơn từ chủ đề này (TechCraft):** Bài này giới thiệu nhanh chiến lược backoff kèm jitter; bản chuyên sâu đi vào ngân sách retry xuyên suốt nhiều hop, chống khuếch đại tải và tránh tự gây retry storm.
+> - **Đọc chuyên sâu:** [Backend Internals (Dev Insider · mở miễn phí P01–P05)](https://www.patreon.com/collection/2114789?view=expanded&source=github)
+> - **Học qua lộ trình video thực chiến:** [Backend Engineering chuẩn Production (Udemy)](https://www.udemy.com/course/backend-engineering-hieu-sau-server-api-chuan-production/?couponCode=TECHCRAFT_BE_DEC13)
+> - **Tài liệu liên quan trên GitHub:** [Retry Storm & Poison Pill DLQ](https://github.com/techcraft-official/production-incident-handbook/blob/main/playbooks/05-retry-storm-poison-pill-dlq.md)

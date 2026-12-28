@@ -29,4 +29,7 @@ flowchart LR
 
 ---
 
-Đọc thêm: [`system-design-visualized/08-modular-monolith-vs-microservices.md`](https://github.com/techcraft-official/system-design-visualized/blob/main/diagrams/08-modular-monolith-vs-microservices.md) · [TechCraft Dev Insider](https://www.patreon.com/collection/2114789?view=expanded&source=github)
+> **Đi sâu hơn từ chủ đề này (TechCraft):** Bảng trên so sánh hai cách điều phối Saga ở mức khung; series chuyên sâu đào sâu compensating transaction, state machine bền vững và xử lý sự kiện đến trễ.
+> - **Đọc chuyên sâu:** [Event Sourcing & CQRS (Dev Insider · trọn bộ P1–P30)](https://www.patreon.com/collection/2388709?view=expanded&source=github)
+> - **Học qua lộ trình video thực chiến:** [Backend Engineering chuẩn Production (Udemy)](https://www.udemy.com/course/backend-engineering-hieu-sau-server-api-chuan-production/?couponCode=TECHCRAFT_BE_DEC13)
+> - **Tài liệu liên quan trên GitHub:** [`system-design-visualized/08-modular-monolith-vs-microservices.md`](https://github.com/techcraft-official/system-design-visualized/blob/main/diagrams/08-modular-monolith-vs-microservices.md)
