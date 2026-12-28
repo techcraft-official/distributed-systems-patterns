@@ -6,6 +6,18 @@ Triết lý của **TechCraft**: Trong hệ thống phân tán, mạng luôn có
 
 ---
 
+## Chuỗi 6 pattern bảo vệ tính tin cậy trên đường đi Request
+
+```mermaid
+flowchart LR
+  REQ["Client / Webhook"] --> IDEM["01. Idempotency Key"]
+  IDEM --> CB["04. Timeout & Circuit Breaker"]
+  CB --> RET["03. Retry + Full Jitter"]
+  RET --> OUT["02. Transactional Outbox"]
+  OUT --> SAGA["05. Saga (Rollback bù trừ)"]
+  SAGA --> LOCK["06. Fencing Token"]
+```
+
 ## Danh mục `6` Pattern cốt lõi
 
 | # | Pattern | Bài toán Production giải quyết |
