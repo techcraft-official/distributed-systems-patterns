@@ -33,5 +33,5 @@ flowchart LR
 
 > **Đi sâu hơn từ chủ đề này (TechCraft):** Sơ đồ trên nêu khung xử lý dual write cốt lõi; series chuyên sâu đào kỹ outbox lag, đảm bảo thứ tự sự kiện, thiết kế event contract và đối soát giữa DB với stream.
 > - **Đọc chuyên sâu:** [Event Sourcing & CQRS (Dev Insider · trọn bộ P1–P30)](https://www.patreon.com/collection/2388709?view=expanded&source=github)
-> - **Học qua lộ trình video thực chiến:** [Backend Engineering chuẩn Production (Udemy)](https://www.udemy.com/course/backend-engineering-hieu-sau-server-api-chuan-production/?couponCode=TECHCRAFT_BE_DEC13)
+> - **Học qua lộ trình video thực chiến:** [Backend Engineering chuẩn Production (Udemy)](https://dub.sh/backend-udemy)
 > - **Tài liệu liên quan trên GitHub:** [`system-design-visualized/05-async-messaging-kafka-vs-rabbitmq.md`](https://github.com/techcraft-official/system-design-visualized/blob/main/diagrams/05-async-messaging-kafka-vs-rabbitmq.md)

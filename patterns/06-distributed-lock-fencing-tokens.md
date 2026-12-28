@@ -36,6 +36,6 @@ sequenceDiagram
 ---
 
 > **Đi sâu hơn từ chủ đề này (TechCraft):** Sơ đồ trên minh họa rủi ro split-brain do GC pause; bản chuyên sâu phân tích lease expiration, ranh giới authority ở tầng lưu trữ và các bẫy phổ biến với lock phân tán.
-> - **Đọc chuyên sâu:** [Backend Internals (Dev Insider · mở miễn phí P01–P05)](https://www.patreon.com/collection/2114789?view=expanded&source=github)
-> - **Học qua lộ trình video thực chiến:** [Backend Engineering chuẩn Production (Udemy)](https://www.udemy.com/course/backend-engineering-hieu-sau-server-api-chuan-production/?couponCode=TECHCRAFT_BE_DEC13)
+> - **Đọc chuyên sâu:** [Backend Internals (Dev Insider · mở miễn phí P01–P05)](https://dub.sh/cta-insider)
+> - **Học qua lộ trình video thực chiến:** [Backend Engineering chuẩn Production (Udemy)](https://dub.sh/backend-udemy)
 > - **Tài liệu liên quan trên GitHub:** [`database-internals/04-isolation-levels-and-locks`](https://github.com/techcraft-official/database-internals/blob/main/04-isolation-levels-and-locks/README.md)
