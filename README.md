@@ -23,7 +23,7 @@ Triết lý của **TechCraft**: Trong hệ thống phân tán, mạng luôn có
 
 > *6 pattern này là khung thiết kế chịu lỗi cốt lõi. Để đào sâu các kịch bản phức tạp thực tế (duplicate delivery, outbox lag, split-brain, reconciliation và bài lab phân tích sự cố):*
 
-- **TechCraft Dev Insider (Patreon):** [Backend Internals (mở miễn phí P01–P05)](https://dub.sh/cta-insider) · [Event Sourcing & CQRS (P1–P30)](https://www.patreon.com/collection/2388709?view=expanded&source=github) · [Data Architecture (P1–P20)](https://www.patreon.com/collection/2451327?view=expanded&source=github)
+- **TechCraft Dev Insider (Patreon):** [Backend Internals (mở miễn phí P01–P05)](https://dub.sh/cta-insider) · [Event Sourcing & CQRS (P1–P30)](https://dub.sh/cta-insider) · [Data Architecture (P1–P20)](https://dub.sh/cta-insider)
 - **Khóa học video trên Udemy:** [Backend Engineering chuẩn Production](https://dub.sh/backend-udemy)
 - **Tài liệu liên quan trên GitHub:** [`system-design-visualized`](https://github.com/techcraft-official/system-design-visualized) · [`production-incident-handbook`](https://github.com/techcraft-official/production-incident-handbook) · [`backend-engineering-roadmap`](https://github.com/techcraft-official/backend-engineering-roadmap)
 
