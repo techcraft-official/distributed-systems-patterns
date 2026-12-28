@@ -35,6 +35,6 @@ stateDiagram-v2
 ---
 
 > **Đi sâu hơn từ chủ đề này (TechCraft):** Trang này phác thảo ba chốt bảo vệ độc lập; nội dung đầy đủ phân tích cách phối hợp timeout budget, thread/pool bulkhead và graceful degradation khi dependency suy yếu.
-> - **Đọc chuyên sâu:** [Backend Internals (Dev Insider · mở miễn phí P01–P05)](https://dub.sh/cta-insider)
-> - **Học qua lộ trình video thực chiến:** [Backend Engineering chuẩn Production (Udemy)](https://dub.sh/backend-udemy)
+> - **Đọc chuyên sâu:** [Backend Internals (Dev Insider · mở miễn phí P01–P05)](https://www.patreon.com/collection/2114789)
+> - **Học qua lộ trình video thực chiến:** [Backend Engineering chuẩn Production (Udemy)](https://dub.sh/backend-udemy) *(đang có ưu đãi)*
 > - **Tài liệu liên quan trên GitHub:** [`engineering-cheatsheets/http-status-and-timeouts.md`](https://github.com/techcraft-official/engineering-cheatsheets/blob/main/cheatsheets/http-status-and-timeouts.md)
