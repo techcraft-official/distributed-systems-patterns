@@ -6,6 +6,9 @@ Triết lý của **TechCraft**: Trong hệ thống phân tán, mạng luôn có
 
 ---
 
+> **Nếu ghi database thành công nhưng gửi message thất bại thì sao?**
+> [Đọc ví dụ miễn phí](./patterns/02-transactional-outbox-cdc.md) · [Học tiếp với Event Sourcing & CQRS trên Dev Insider](https://www.patreon.com/collection/2388709)
+
 ## Chuỗi 6 pattern bảo vệ tính tin cậy trên đường đi Request
 
 ```mermaid
@@ -36,7 +39,7 @@ flowchart LR
 > *6 pattern này là khung thiết kế chịu lỗi cốt lõi. Để đào sâu các kịch bản phức tạp thực tế (duplicate delivery, outbox lag, split-brain, reconciliation và bài lab phân tích sự cố):*
 
 - **TechCraft Dev Insider (Patreon):** [Backend Internals (mở miễn phí P01–P05)](https://www.patreon.com/collection/2114789) · [Event Sourcing & CQRS (P1–P30)](https://www.patreon.com/collection/2388709) · [Data Architecture (P1–P20)](https://www.patreon.com/collection/2451327)
-- **Khóa học video trên Udemy (đang có ưu đãi):** [Backend Engineering chuẩn Production](https://dub.sh/backend-udemy)
+- **Khóa học video trên Udemy:** [Backend Engineering chuẩn Production](https://dub.sh/backend-udemy)
 - **Tài liệu liên quan trên GitHub:** [`system-design-visualized`](https://github.com/techcraft-official/system-design-visualized) · [`production-incident-handbook`](https://github.com/techcraft-official/production-incident-handbook) · [`backend-engineering-roadmap`](https://github.com/techcraft-official/backend-engineering-roadmap)
 
 Giấy phép: [MIT](./LICENSE)
