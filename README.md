@@ -10,6 +10,8 @@ Triết lý của **TechCraft**: Trong hệ thống phân tán, mạng luôn có
 > [Đọc ví dụ miễn phí](./patterns/02-transactional-outbox-cdc.md) · [Học tiếp với Event Sourcing & CQRS trên Dev Insider](https://www.patreon.com/collection/2388709)
 >
 > [Bài tập trên TechCraft Hub · Xử lý thông báo đơn hàng đến hai lần](https://techcraft-official.github.io/awesome-engineering/repo/microservices-demo/vi/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons)
+>
+> [English · Engineering exercises](https://techcraft-official.github.io/awesome-engineering/en/?utm_source=github)
 
 ## Chuỗi 6 pattern bảo vệ tính tin cậy trên đường đi Request
 

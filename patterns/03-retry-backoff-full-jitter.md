@@ -36,5 +36,5 @@ Cách này rải đều lưu lượng retry trên trục thời gian, giúp back
 
 > **Đi sâu hơn từ chủ đề này (TechCraft):** Bài này giới thiệu nhanh chiến lược backoff kèm jitter; bản chuyên sâu đi vào ngân sách retry xuyên suốt nhiều hop, chống khuếch đại tải và tránh tự gây retry storm.
 > - **Đọc chuyên sâu:** [Backend Internals (Dev Insider · mở miễn phí P01–P05)](https://www.patreon.com/collection/2114789)
-> - **Học qua lộ trình video thực chiến:** [Backend Engineering chuẩn Production (Udemy)](https://dub.sh/backend-udemy) *(đang có ưu đãi)*
+> - **Xem giáo trình và học phí:** [Backend Engineering chuẩn Production (Udemy)](https://dub.sh/backend-udemy)
 > - **Tài liệu liên quan trên GitHub:** [Retry Storm & Poison Pill DLQ](https://github.com/techcraft-official/production-incident-handbook/blob/main/playbooks/05-retry-storm-poison-pill-dlq.md)
