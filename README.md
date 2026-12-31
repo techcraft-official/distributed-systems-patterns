@@ -11,7 +11,7 @@ Triết lý của **TechCraft**: Trong hệ thống phân tán, mạng luôn có
 >
 > [Bài tập trên TechCraft Hub · Xử lý thông báo đơn hàng đến hai lần](https://techcraft-official.github.io/awesome-engineering/repo/microservices-demo/vi/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons)
 >
-> [English · Engineering exercises](https://techcraft-official.github.io/awesome-engineering/en/?utm_source=github)
+> [English · Handle a duplicate order event](https://techcraft-official.github.io/awesome-engineering/repo/microservices-demo/en/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons)
 
 ## Mẫu thực hành miễn phí · Free templates
 
