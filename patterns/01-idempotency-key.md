@@ -35,5 +35,5 @@ sequenceDiagram
 
 > **Đi sâu hơn từ chủ đề này (TechCraft):** Pattern này tóm gọn cấu trúc khóa chống lặp; phần chuyên sâu phân tích race condition khi gọi đồng thời, retention policy và xử lý trạng thái trung gian trên Production.
 > - **Đọc chuyên sâu:** [Backend Internals (Dev Insider · mở miễn phí P01–P05)](https://www.patreon.com/collection/2114789)
-> - **Xem giáo trình và học phí:** [Backend Engineering chuẩn Production (Udemy)](https://dub.sh/backend-udemy)
+> - **Xem giáo trình và học phí:** [Payment System (Udemy)](https://dub.sh/payment-udemy) · [Backend Engineering chuẩn Production (Udemy)](https://dub.sh/backend-udemy)
 > - **Tài liệu liên quan trên GitHub:** [`backend-engineering-roadmap/04-distributed-systems`](https://github.com/techcraft-official/backend-engineering-roadmap/blob/main/04-distributed-systems/README.md)

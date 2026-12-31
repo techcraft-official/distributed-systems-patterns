@@ -43,7 +43,7 @@ flowchart LR
 > *6 pattern này là khung thiết kế chịu lỗi cốt lõi. Để đào sâu các kịch bản phức tạp thực tế (duplicate delivery, outbox lag, split-brain, reconciliation và bài lab phân tích sự cố):*
 
 - **TechCraft Dev Insider (Patreon):** [Backend Internals (mở miễn phí P01–P05)](https://www.patreon.com/collection/2114789) · [Event Sourcing & CQRS (P1–P30)](https://www.patreon.com/collection/2388709) · [Data Architecture (P1–P20)](https://www.patreon.com/collection/2451327)
-- **Khóa học video trên Udemy:** [Backend Engineering chuẩn Production](https://dub.sh/backend-udemy)
+- **Khóa học video trên Udemy:** [Payment System · Thiết kế hệ thống thanh toán](https://dub.sh/payment-udemy) · [Backend Engineering chuẩn Production](https://dub.sh/backend-udemy)
 - **Tài liệu liên quan trên GitHub:** [`system-design-visualized`](https://github.com/techcraft-official/system-design-visualized) · [`production-incident-handbook`](https://github.com/techcraft-official/production-incident-handbook) · [`backend-engineering-roadmap`](https://github.com/techcraft-official/backend-engineering-roadmap)
 
 Giấy phép: [MIT](./LICENSE)
