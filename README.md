@@ -6,7 +6,7 @@
 
 **Example** · The process stops after saving an order but before publishing its event. Commit the order and outbox row together. A relay can resend an event, so the consumer should commit its event ID and business change together to deduplicate delivery.
 
-[Phân tích sự cố](https://techcraft-official.github.io/vi/?utm_source=github&utm_medium=referral&utm_campaign=production-cases&utm_content=distributed-systems-patterns#case-pending) · [Explore the case](https://techcraft-official.github.io/en/?utm_source=github&utm_medium=referral&utm_campaign=production-cases&utm_content=distributed-systems-patterns#case-pending)
+[Phân tích sự cố](https://techcraft-official.github.io/cases/payment-pending/vi/?utm_source=github&utm_medium=referral&utm_campaign=production-cases&utm_content=distributed-systems-patterns) · [Explore the case](https://techcraft-official.github.io/cases/payment-pending/en/?utm_source=github&utm_medium=referral&utm_campaign=production-cases&utm_content=distributed-systems-patterns)
 
 [Mô phỏng · Chống trùng](https://techcraft-official.github.io/playgrounds/idempotency/vi/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons&utm_content=distributed-systems-patterns) · [Simulation · Deduplication](https://techcraft-official.github.io/playgrounds/idempotency/en/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons&utm_content=distributed-systems-patterns)
 
@@ -49,6 +49,23 @@ flowchart LR
 | **06** | [Distributed Lock & Fencing Tokens](./patterns/06-distributed-lock-fencing-tokens.md) | Vì sao Redis lock thuần vẫn bị split-brain khi GC pause / network partition |
 
 ---
+
+## Tự kiểm chứng · Reproduce the result
+
+Payment · Gửi lại cùng giao dịch, số đơn vị bị trừ giảm từ 200 xuống 100 khi bật chống trùng.
+
+Payment · Debited units after a replay, 200 → 100.
+
+[Chạy 6 lab bằng Python](https://github.com/techcraft-official/production-incident-handbook/tree/main/production-failure-labs) · [Run the six labs](https://github.com/techcraft-official/production-incident-handbook/blob/main/production-failure-labs/README.en.md)
+
+Trong thư mục `production-failure-labs` · From the lab directory
+
+```sh
+python -X utf8 labs.py payment --lang vi
+python -X utf8 labs.py payment --lang en
+```
+
+Kết quả mô phỏng · Simulated results, not production benchmarks.
 
 ## Học tiếp · Further study
 

@@ -31,6 +31,8 @@ flowchart LR
 
 ---
 
+**Tách hai rủi ro.** [Idempotency](01-idempotency-key.md) xử lý lệnh gửi lại. Outbox ghi sự kiện cùng thay đổi đơn trong một giao dịch. Nếu relay phát hai lần, bên nhận vẫn cần chống trùng. [Đơn Pending · Thử webhook](https://techcraft-official.github.io/cases/payment-pending/vi/?utm_source=github&utm_medium=referral&utm_campaign=production-cases) · [Replay a payment webhook](https://techcraft-official.github.io/cases/payment-pending/en/?utm_source=github&utm_medium=referral&utm_campaign=production-cases)
+
 > **Đi sâu hơn từ chủ đề này (TechCraft):** Sơ đồ trên nêu khung xử lý dual write cốt lõi; series chuyên sâu đào kỹ outbox lag, đảm bảo thứ tự sự kiện, thiết kế event contract và đối soát giữa DB với stream.
 > - **Đọc chuyên sâu:** [Event Sourcing & CQRS (Dev Insider · trọn bộ P1–P30)](https://www.patreon.com/collection/2388709)
 > - **Xem giáo trình và học phí:** [Payment System (Udemy)](https://dub.sh/payment-udemy) · [Backend Engineering chuẩn Production (Udemy)](https://dub.sh/backend-udemy)
