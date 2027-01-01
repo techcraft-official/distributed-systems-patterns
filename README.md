@@ -2,11 +2,13 @@
 
 > Tập hợp `6` pattern thiết kế hệ thống phân tán chuẩn Production — luôn nêu rõ **khi nào nên dùng**, **khi nào KHÔNG nên dùng**, **sơ đồ cơ chế (Mermaid)** và **checklist triển khai thực tế**.
 
-**Ví dụ thực tế** · Cổng thanh toán đã trừ tiền nhưng phản hồi bị mất. Khi thử lại, dùng cùng `idempotency key` cho cùng yêu cầu. Phía xử lý cần lưu kết quả để trả lại và ngăn hai lần thực thi đồng thời.
+**Ví dụ thực tế** · Đơn đã được ghi nhưng tiến trình dừng trước khi gửi sự kiện. Ghi đơn và bản ghi Outbox trong cùng giao dịch. Nếu bên phát gửi lại, bên nhận lưu mã sự kiện cùng thay đổi nghiệp vụ trong một giao dịch để tránh xử lý trùng.
 
-**Example** · A payment succeeds but its response is lost. Retry the same request with the same idempotency key. The handler must prevent concurrent execution and replay the stored result.
+**Example** · The process stops after saving an order but before publishing its event. Commit the order and outbox row together. A relay can resend an event, so the consumer should commit its event ID and business change together to deduplicate delivery.
 
-[Thử mô phỏng](https://techcraft-official.github.io/playgrounds/idempotency/vi/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons&utm_content=distributed-systems-patterns) · [Try the simulation](https://techcraft-official.github.io/playgrounds/idempotency/en/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons&utm_content=distributed-systems-patterns)
+[Phân tích sự cố](https://techcraft-official.github.io/vi/?utm_source=github&utm_medium=referral&utm_campaign=production-cases&utm_content=distributed-systems-patterns#case-pending) · [Explore the case](https://techcraft-official.github.io/en/?utm_source=github&utm_medium=referral&utm_campaign=production-cases&utm_content=distributed-systems-patterns#case-pending)
+
+[Mô phỏng · Chống trùng](https://techcraft-official.github.io/playgrounds/idempotency/vi/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons&utm_content=distributed-systems-patterns) · [Simulation · Deduplication](https://techcraft-official.github.io/playgrounds/idempotency/en/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons&utm_content=distributed-systems-patterns)
 
 Triết lý của **TechCraft**: Trong hệ thống phân tán, mạng luôn có thể timeout, message luôn có thể giao trùng, và đồng hồ luôn có thể lệch. Thiết kế tốt là thiết kế sống sót bình tĩnh khi những điều đó xảy ra.
 
