@@ -13,7 +13,7 @@ Triết lý của **TechCraft**: Trong hệ thống phân tán, mạng luôn có
 ---
 
 > **Nếu ghi database thành công nhưng gửi message thất bại thì sao?**
-> [Đọc ví dụ miễn phí](./patterns/02-transactional-outbox-cdc.md) · [Học tiếp với Event Sourcing & CQRS trên Dev Insider](https://www.patreon.com/collection/2388709)
+> [Đọc ví dụ miễn phí](./patterns/02-transactional-outbox-cdc.md)
 >
 > [Bài tập trên TechCraft Hub · Xử lý thông báo đơn hàng đến hai lần](https://techcraft-official.github.io/awesome-engineering/repo/microservices-demo/vi/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons)
 >
@@ -48,12 +48,23 @@ flowchart LR
 
 ---
 
-## Liên kết hệ sinh thái TechCraft
+## Học tiếp · Further study
 
-> *6 pattern này là khung thiết kế chịu lỗi cốt lõi. Để đào sâu các kịch bản phức tạp thực tế (duplicate delivery, outbox lag, split-brain, reconciliation và bài lab phân tích sự cố):*
+Theo dõi điều gì xảy ra khi một sự kiện được gửi hai lần. *Follow what happens when the same event is delivered twice.*
 
-- **TechCraft Dev Insider (Patreon):** [Đọc miễn phí bài đầu](https://www.patreon.com/posts/155821288?collection=2114789) · [Backend Internals](https://www.patreon.com/collection/2114789) · [Event Sourcing & CQRS (P1–P30)](https://www.patreon.com/collection/2388709) · [Data Architecture (P1–P20)](https://www.patreon.com/collection/2451327)
-- **Khóa học video trên Udemy:** [Payment System · Thiết kế hệ thống thanh toán](https://dub.sh/payment-udemy) · [Backend Engineering chuẩn Production](https://dub.sh/backend-udemy)
+- [Dev Insider · Event Sourcing & CQRS (VI)](https://www.patreon.com/collection/2388709)
+- [Udemy · Payment System (VI)](https://dub.sh/payment-udemy) · [Payment System (EN)](https://dub.sh/payment-udemy-en)
+
+<details>
+<summary>Khám phá tài liệu khác · More resources</summary>
+
+- [Dev Insider · Đọc miễn phí bài đầu](https://www.patreon.com/posts/155821288?collection=2114789)
+- [Dev Insider · Backend Internals](https://www.patreon.com/collection/2114789)
+- [Dev Insider · Data Architecture (P1–P20)](https://www.patreon.com/collection/2451327)
+- [Udemy · Backend Engineering chuẩn Production](https://dub.sh/backend-udemy)
+
+</details>
+
 - **Tài liệu liên quan trên GitHub:** [`system-design-visualized`](https://github.com/techcraft-official/system-design-visualized) · [`production-incident-handbook`](https://github.com/techcraft-official/production-incident-handbook) · [`backend-engineering-roadmap`](https://github.com/techcraft-official/backend-engineering-roadmap)
 
 Giấy phép: [MIT](./LICENSE)
