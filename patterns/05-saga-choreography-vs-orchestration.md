@@ -29,6 +29,8 @@ flowchart LR
 
 ---
 
+> **Thử trên TechCraft Hub** · [Đối soát khi mất webhook](https://techcraft-official.github.io/cases/payment-pending/vi/?utm_source=github&utm_medium=referral&utm_campaign=github-docs&utm_content=pattern_05) · **EN** [Reconcile a lost webhook](https://techcraft-official.github.io/cases/payment-pending/en/?utm_source=github&utm_medium=referral&utm_campaign=github-docs&utm_content=pattern_05)
+>
 > **Đi sâu hơn từ chủ đề này (TechCraft):** Bảng trên so sánh hai cách điều phối Saga ở mức khung; series chuyên sâu đào sâu compensating transaction, state machine bền vững và xử lý sự kiện đến trễ.
 > - **Đọc chuyên sâu:** [Event Sourcing & CQRS (Dev Insider · trọn bộ P1–P30)](https://www.patreon.com/collection/2388709)
 > - **Xem giáo trình và học phí:** [Payment System (Udemy)](https://dub.sh/payment-udemy) · [Backend Engineering chuẩn Production (Udemy)](https://dub.sh/backend-udemy)

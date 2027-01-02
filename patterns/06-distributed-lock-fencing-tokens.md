@@ -8,12 +8,17 @@ Ví dụ dưới đây giả định mỗi lượt cấp khóa cho một sản p
 
 ```sql
 UPDATE products
-SET price = $1, last_fence_token = $2
-WHERE id = $3 AND last_fence_token < $2
-RETURNING id, price, last_fence_token;
+SET price = $1,
+    last_fence_token = $2
+WHERE id = $3
+  AND last_fence_token < $2
+RETURNING id, price,
+          last_fence_token;
 ```
 
 Nếu sản phẩm đã có token 34, cả token 33 và lần gửi lại token 34 đều bị từ chối. Ứng dụng cần kiểm tra kết quả trước khi báo thành công. Nếu cùng một lượt giữ khóa được phép ghi nhiều lần, cần thêm quy tắc sắp thứ tự cho các lần ghi đó.
+
+[Nguồn về fencing tokens / Fencing reference](https://martin.kleppmann.com/2016/02/08/how-to-do-distributed-locking.html)
 
 ## 1. Lỗ hổng kinh điển của Lock có TTL (Redis `SET NX PX`)
 
@@ -52,6 +57,41 @@ sequenceDiagram
 
 ---
 
+<details>
+<summary>Thử trên máy · Ghi theo thứ tự 34 → 33 → 34 / Run locally · Replay writes in order 34 → 33 → 34</summary>
+
+Python 3.13.3 · SQLite 3.49.1 · 2027-01-02 · Dữ liệu giả lập / Synthetic data
+
+```python
+import sqlite3
+db = sqlite3.connect(":memory:")
+db.execute("CREATE TABLE prices(id INTEGER PRIMARY KEY, price INT, fence INT NOT NULL)")
+db.execute("INSERT INTO prices VALUES(1, 120000, 0)")
+def save(price, token):
+    sql = '''UPDATE prices SET price=?, fence=?
+             WHERE id=1 AND fence < ?'''
+    return db.execute(sql, (price, token, token)).rowcount
+rows = [save(90000, 34), save(120000, 33), save(90000, 34)]
+assert rows == [1, 0, 0]
+price, fence = db.execute("SELECT price, fence FROM prices").fetchone()
+assert (price, fence) == (90000, 34)
+print(rows, price, fence)
+```
+
+Kết quả / Output
+
+```text
+[1, 0, 0] 90000 34
+```
+
+Giá giữ ở 90.000 đồng. Mô hình chỉ thử điều kiện ghi, chưa mô phỏng dịch vụ cấp token. Một đường ghi bỏ qua điều kiện sẽ phá vỡ bảo đảm này.
+
+The price stays at 90,000. This checks the write condition only. Token issuance is outside the model. A writer bypassing the check breaks the guarantee.
+
+</details>
+
+> **Thử trên TechCraft Hub** · [Thử ghi giá bằng token cũ](https://techcraft-official.github.io/playgrounds/fencing/vi/?utm_source=github&utm_medium=referral&utm_campaign=github-docs&utm_content=pattern_06) · **EN** [Replay a stale write](https://techcraft-official.github.io/playgrounds/fencing/en/?utm_source=github&utm_medium=referral&utm_campaign=github-docs&utm_content=pattern_06)
+>
 > **Đi sâu hơn từ chủ đề này (TechCraft):** Sơ đồ trên minh họa rủi ro split-brain do GC pause; bản chuyên sâu phân tích lease expiration, ranh giới authority ở tầng lưu trữ và các bẫy phổ biến với lock phân tán.
 > - **Đọc chuyên sâu:** [Backend Internals (Dev Insider)](https://www.patreon.com/collection/2114789)
 > - **Xem giáo trình và học phí:** [Backend Engineering chuẩn Production (Udemy)](https://dub.sh/backend-udemy)

@@ -33,6 +33,8 @@ sequenceDiagram
 
 ---
 
+> **Thử trên TechCraft Hub** · [Gửi lại yêu cầu thanh toán](https://techcraft-official.github.io/playgrounds/idempotency/vi/?utm_source=github&utm_medium=referral&utm_campaign=github-docs&utm_content=pattern_01) · **EN** [Retry a payment](https://techcraft-official.github.io/playgrounds/idempotency/en/?utm_source=github&utm_medium=referral&utm_campaign=github-docs&utm_content=pattern_01)
+>
 > **Đi sâu hơn từ chủ đề này (TechCraft):** Pattern này tóm gọn cấu trúc khóa chống lặp; phần chuyên sâu phân tích race condition khi gọi đồng thời, retention policy và xử lý trạng thái trung gian trên Production.
 > - **Đọc chuyên sâu:** [Backend Internals (Dev Insider)](https://www.patreon.com/collection/2114789)
 > - **Xem giáo trình và học phí:** [Payment System (Udemy)](https://dub.sh/payment-udemy) · [Backend Engineering chuẩn Production (Udemy)](https://dub.sh/backend-udemy)

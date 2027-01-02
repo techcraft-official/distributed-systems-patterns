@@ -34,6 +34,8 @@ stateDiagram-v2
 
 ---
 
+> **Thử trên TechCraft Hub** · [Chia ngân sách timeout](https://techcraft-official.github.io/playgrounds/retry/vi/?utm_source=github&utm_medium=referral&utm_campaign=github-docs&utm_content=pattern_04) · **EN** [Budget a retry](https://techcraft-official.github.io/playgrounds/retry/en/?utm_source=github&utm_medium=referral&utm_campaign=github-docs&utm_content=pattern_04)
+>
 > **Đi sâu hơn từ chủ đề này (TechCraft):** Trang này phác thảo ba chốt bảo vệ độc lập; nội dung đầy đủ phân tích cách phối hợp timeout budget, thread/pool bulkhead và graceful degradation khi dependency suy yếu.
 > - **Đọc chuyên sâu:** [Backend Internals (Dev Insider)](https://www.patreon.com/collection/2114789)
 > - **Xem giáo trình và học phí:** [Backend Engineering chuẩn Production (Udemy)](https://dub.sh/backend-udemy)

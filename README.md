@@ -4,9 +4,9 @@
 
 **Ví dụ thực tế** · Đơn đã được ghi nhưng tiến trình dừng trước khi gửi sự kiện. Ghi đơn và bản ghi Outbox trong cùng giao dịch. Nếu bên phát gửi lại, bên nhận lưu mã sự kiện cùng thay đổi nghiệp vụ trong một giao dịch để tránh xử lý trùng.
 
-**Example** · The process stops after saving an order but before publishing its event. Commit the order and outbox row together. A relay can resend an event, so the consumer should commit its event ID and business change together to deduplicate delivery.
-
 [Phân tích sự cố](https://techcraft-official.github.io/cases/payment-pending/vi/?utm_source=github&utm_medium=referral&utm_campaign=production-cases&utm_content=distributed-systems-patterns) · [Explore the case](https://techcraft-official.github.io/cases/payment-pending/en/?utm_source=github&utm_medium=referral&utm_campaign=production-cases&utm_content=distributed-systems-patterns)
+
+**Example** · The process stops after saving an order but before publishing its event. Commit the order and outbox row together. A relay can resend an event, so the consumer should commit its event ID and business change together to deduplicate delivery.
 
 [Mô phỏng · Chống trùng](https://techcraft-official.github.io/playgrounds/idempotency/vi/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons&utm_content=distributed-systems-patterns) · [Simulation · Deduplication](https://techcraft-official.github.io/playgrounds/idempotency/en/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons&utm_content=distributed-systems-patterns)
 

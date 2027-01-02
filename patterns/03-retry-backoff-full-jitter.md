@@ -34,6 +34,8 @@ Cách này rải đều lưu lượng retry trên trục thời gian, giúp back
 
 ---
 
+> **Thử trên TechCraft Hub** · [Chia ngân sách timeout](https://techcraft-official.github.io/playgrounds/retry/vi/?utm_source=github&utm_medium=referral&utm_campaign=github-docs&utm_content=pattern_03) · **EN** [Budget a retry](https://techcraft-official.github.io/playgrounds/retry/en/?utm_source=github&utm_medium=referral&utm_campaign=github-docs&utm_content=pattern_03)
+>
 > **Đi sâu hơn từ chủ đề này (TechCraft):** Bài này giới thiệu nhanh chiến lược backoff kèm jitter; bản chuyên sâu đi vào ngân sách retry xuyên suốt nhiều hop, chống khuếch đại tải và tránh tự gây retry storm.
 > - **Đọc chuyên sâu:** [Backend Internals (Dev Insider)](https://www.patreon.com/collection/2114789)
 > - **Xem giáo trình và học phí:** [Payment System (Udemy)](https://dub.sh/payment-udemy) · [Backend Engineering chuẩn Production (Udemy)](https://dub.sh/backend-udemy)
